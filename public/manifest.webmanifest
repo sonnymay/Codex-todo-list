@@ -1,0 +1,9 @@
+{
+  "name": "Quest Log",
+  "short_name": "QuestLog",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09050f",
+  "theme_color": "#09050f",
+  "icons": []
+}
